@@ -54,7 +54,7 @@ https://github.com/lizaalert/lacmus/tree/dev_desktopApp/RescuerLaApp/Views
 
 - `MainWindow.xaml` - основное окно программы
 
-![](imgs/Desktop-app-ui.jpg)
+![](imgs/Desktop-app-ui.png)
 
 Интерфейс состоит из следующих блоков. Также приведены используемые контролы и ссылки на avalonia UI документацию, ссылки на соответствующие строки кода:
 
