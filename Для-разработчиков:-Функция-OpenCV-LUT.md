@@ -31,6 +31,6 @@ lookup_table = np.dstack(channels_lookups)
 
 Здесь np.tile повторяет один и тот же массив num_channels раз, а dstack конкатенирует их вдоль оси "вглубину", формируя тензор размерности (1, 256, 3). Схематично это выглядит так:
 
-![dstack](https://raw.githubusercontent.com/prickly-u/lacmus-wiki/master/imgs/dstack_for_LUT.png)
+![dstack](imgs/dstack_for_LUT.png)
 
 That's it.
