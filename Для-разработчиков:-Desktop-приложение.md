@@ -48,7 +48,7 @@
 ### View
 
 View представлена `XAML` кодом с описанием интерфейса:
-https://github.com/lacmus-foundation/lacmus-app/tree/dev/Views
+https://github.com/lacmus-foundation/lacmus-app/tree/master/Views
 
 - `MainWindow.xaml` - основное окно программы
 
@@ -56,29 +56,29 @@ https://github.com/lacmus-foundation/lacmus-app/tree/dev/Views
 
 Интерфейс состоит из следующих блоков. Также приведены используемые контролы и ссылки на avalonia UI документацию, ссылки на соответствующие строки кода:
 
-- [Главное меню программы](https://github.com/lacmus-foundation/lacmus-app/tree/dev/Views/MainWindow.xaml#L22)
+- [Главное меню программы](https://github.com/lacmus-foundation/lacmus-app/tree/master/Views/MainWindow.xaml#L22)
   - [StackPanel](https://avaloniaui.net/docs/controls/stackpanel)
   - [Grid](https://avaloniaui.net/docs/controls/grid)
   - [Menu](https://avaloniaui.net/docs/controls/menu)
-- [Туллбар](hthttps://github.com/lacmus-foundation/lacmus-app/tree/dev/Views/MainWindow.xaml#L55)
+- [Туллбар](hthttps://github.com/lacmus-foundation/lacmus-app/tree/master/Views/MainWindow.xaml#L55)
   - [StackPanel](https://avaloniaui.net/docs/controls/stackpanel)
   - [Grid](https://avaloniaui.net/docs/controls/grid)
   - [ToolTip](https://avaloniaui.net/docs/controls/tooltip)
   - [Button](https://avaloniaui.net/docs/controls/button)
-- [Окно просмотра фотографий (ViewPort)](https://github.com/lacmus-foundation/lacmus-app/tree/dev/Views/MainWindow.xaml#L150)
+- [Окно просмотра фотографий (ViewPort)](https://github.com/lacmus-foundation/lacmus-app/tree/master/Views/MainWindow.xaml#L150)
   - [Grid](https://avaloniaui.net/docs/controls/grid)
   - [ScrollViewer](https://avaloniaui.net/docs/controls/scrollviewer)
   - [paz:ZoomBorder](https://github.com/wieslawsoltes/PanAndZoom) - кастомный контрол
   - [Canvas](https://avaloniaui.net/docs/controls/canvas)
   - [ContextMenu](https://avaloniaui.net/docs/controls/contextmenu)
   - [Polygon](https://docs.microsoft.com/ru-ru/dotnet/framework/wpf/graphics-multimedia/how-to-draw-a-closed-shape-by-using-the-polygon-element) - ссылка на MSDN
-- [Карусель фотографий (Боковая панель со списком фотографий и их миниатюрами)](https://github.com/lacmus-foundation/lacmus-app/tree/dev/Views/MainWindow.xaml#L84)
+- [Карусель фотографий (Боковая панель со списком фотографий и их миниатюрами)](https://github.com/lacmus-foundation/lacmus-app/tree/master/Views/MainWindow.xaml#L84)
   - [Grid](https://avaloniaui.net/docs/controls/grid)
   - [ListBox](https://avaloniaui.net/docs/controls/listbox)
   - [Canvas]()
   - [StackPanel](https://avaloniaui.net/docs/controls/stackpanel)
   - [CheckBox]()
-- [Строка состояния](https://github.com/lacmus-foundation/lacmus-app/tree/dev/Views/MainWindow.xaml#L197)
+- [Строка состояния](https://github.com/lacmus-foundation/lacmus-app/tree/master/Views/MainWindow.xaml#L197)
   - [Grid](https://avaloniaui.net/docs/controls/grid)
   - [TextBlock](https://avaloniaui.net/docs/controls/textblock)
 
@@ -91,7 +91,7 @@ https://github.com/lacmus-foundation/lacmus-app/tree/dev/Views
 ### View-Model
 
 View-Model представлена `cs` кодом.  View-Model спроектирована с использованием ReactiveUI фреймворка, вместо стандартного `INotifyPrepertyChange` интерфейса:
-https://github.com/lacmus-foundation/lacmus-app/tree/dev/ViewModels
+https://github.com/lacmus-foundation/lacmus-app/tree/master/ViewModels
 
 - `MainWindowViewModel.cs` - главная VM программы
 
@@ -104,7 +104,7 @@ https://github.com/lacmus-foundation/lacmus-app/tree/dev/ViewModels
 ### Model
 
 Model представлена `cs` кодом:
-https://github.com/lacmus-foundation/lacmus-app/tree/dev/Models
+https://github.com/lacmus-foundation/lacmus-app/tree/master/Models
 
 - `Docker.cs` - Docker агент - осуществляет управление Docker контейнерами.
 
